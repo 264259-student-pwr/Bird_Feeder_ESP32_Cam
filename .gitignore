@@ -1,0 +1,19 @@
+# Python - ignoruj środowisko i cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Google & Secrets - TO NIE MOŻE TRAFIĆ DO SIECI
+credentials.json
+token.json
+client_secret*.json
+*.env
+
+# ESP32
+*.bin
+*.elf
+
+# VS Code & System
+.vscode/
+Thumbs.db
+.DS_Store
